@@ -1,0 +1,76 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#game-container { text-align: center; }
+
+#status {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+#status span { color: #00d4ff; font-weight: bold; }
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+.cell {
+    background-color: #1e1e1e;
+    border: 2px solid #333;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cell:hover { background-color: #2a2a2a; }
+.cell.x { color: #00d4ff; }
+.cell.o { color: #ff4b2b; }
+
+/* Overlay de Fim de Jogo */
+#screen-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.hidden { display: none !important; }
+
+.message-box {
+    background: #222;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid #00d4ff;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    background: #00d4ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #0099cc; }
